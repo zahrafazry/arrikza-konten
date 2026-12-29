@@ -1,3 +1,6 @@
 # Arrikza konten
 
-Video dzikir Arrikza untuk dijadwalkan di Repliz.
+Video Arrikza untuk dijadwalkan di Repliz.
+
+- `dzikir/`: video dzikir
+- `ugc/`: video UGC
